@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.env
+config.py
+accounts.txt
+Webshare*.txt
+debug_*.png
+debug_*.py
+debug_*.txt
+.tempmediaStorage/
+.system_generated/
+brain/
